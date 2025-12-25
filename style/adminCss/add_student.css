@@ -1,0 +1,591 @@
+/* student.css - Additional styles for student management */
+
+/* Form Elements */
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-col {
+    flex: 1;
+}
+
+.form-control, .form-select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e1e5ee;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+.form-control:focus, .form-select:focus {
+    outline: none;
+    border-color: #4a6fa5;
+    box-shadow: 0 0 0 3px rgba(74, 111, 165, 0.1);
+}
+
+/* Password strength indicator */
+.strength-indicator {
+    margin-top: 5px;
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.strength-indicator.weak {
+    background: #ffeaea;
+    color: #d63031;
+}
+
+.strength-indicator.fair {
+    background: #fff9e6;
+    color: #f39c12;
+}
+
+.strength-indicator.good {
+    background: #e8f7ef;
+    color: #27ae60;
+}
+
+.strength-indicator.strong {
+    background: #d4edda;
+    color: #155724;
+    font-weight: bold;
+}
+
+.match-indicator {
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+.match-indicator.match {
+    color: #27ae60;
+}
+
+.match-indicator.no-match {
+    color: #e74c3c;
+}
+
+/* Bulk Actions */
+.bulk-actions-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+.bulk-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.bulk-select {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.select-all {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.bulk-options {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+    max-width: 400px;
+}
+
+/* Students Table */
+.students-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.students-table th {
+    background: #f8f9fa;
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+    color: #2c3e50;
+    border-bottom: 2px solid #e1e5ee;
+}
+
+.students-table td {
+    padding: 15px;
+    border-bottom: 1px solid #f1f2f6;
+    vertical-align: middle;
+}
+
+.student-item:hover {
+    background: #f8f9fa;
+}
+
+.student-item.voted {
+    background: #f8f9fa;
+}
+
+/* Student Info in Table */
+.student-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.student-avatar {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #4a6fa5 0%, #3a4f8c 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.student-details h5 {
+    color: #2c3e50;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.student-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    color: #666;
+    font-size: 12px;
+}
+
+.student-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.student-meta i {
+    color: #4a6fa5;
+    font-size: 11px;
+}
+
+.candidate-badge {
+    background: #e8f7ef;
+    color: #27ae60;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Badges */
+.department-badge, .year-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.department-badge {
+    background: #eef1f7;
+    color: #4a6fa5;
+}
+
+.year-badge {
+    background: #f8f9fa;
+    color: #666;
+}
+
+/* Status Cell */
+.status-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 10px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-badge.voted {
+    background: #e8f7ef;
+    color: #27ae60;
+}
+
+.status-badge.not-voted {
+    background: #f1f2f6;
+    color: #666;
+}
+
+.vote-count {
+    font-size: 11px;
+    color: #95a5a6;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.action-btn {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.action-btn.edit {
+    background: #f1f2f6;
+    color: #3498db;
+}
+
+.action-btn.edit:hover {
+    background: #3498db;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.action-btn.toggle {
+    background: #f1f2f6;
+    color: #9b59b6;
+}
+
+.action-btn.toggle:hover {
+    background: #9b59b6;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.action-btn.candidate {
+    background: #f1f2f6;
+    color: #27ae60;
+}
+
+.action-btn.candidate:hover {
+    background: #27ae60;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.action-btn.delete {
+    background: #f1f2f6;
+    color: #e74c3c;
+}
+
+.action-btn.delete:hover {
+    background: #e74c3c;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Distribution Charts */
+.distribution-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    margin-top: 25px;
+}
+
+.distribution-tabs {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f1f2f6;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    background: none;
+    border: none;
+    color: #666;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.3s;
+}
+
+.tab-btn:hover {
+    color: #4a6fa5;
+}
+
+.tab-btn.active {
+    color: #4a6fa5;
+    font-weight: 600;
+}
+
+.tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #4a6fa5;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.distribution-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.distribution-item {
+    margin-bottom: 15px;
+}
+
+.distribution-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.distribution-label span:first-child {
+    color: #2c3e50;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.distribution-count {
+    color: #666;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.distribution-bar {
+    height: 8px;
+    background: #f1f2f6;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4a6fa5 0%, #3a4f8c 100%);
+    border-radius: 4px;
+    transition: width 1s ease-in-out;
+}
+
+.empty-distribution {
+    text-align: center;
+    padding: 40px 20px;
+    color: #95a5a6;
+}
+
+.empty-distribution i {
+    font-size: 40px;
+    margin-bottom: 15px;
+    opacity: 0.5;
+}
+
+/* Stats Card */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.stat-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+    color: white;
+    font-size: 20px;
+}
+
+.stat-icon.total {
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+}
+
+.stat-icon.voted {
+    background: linear-gradient(135deg, #27ae60 0%, #219653 100%);
+}
+
+.stat-icon.departments {
+    background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);
+}
+
+.stat-icon.years {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+}
+
+.stat-info h4 {
+    color: #666;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.stat-number {
+    color: #2c3e50;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Success Card Status */
+.status-voted, .status-not-voted {
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.status-voted {
+    background: #e8f7ef;
+    color: #27ae60;
+}
+
+.status-not-voted {
+    background: #f1f2f6;
+    color: #666;
+}
+
+.password-note {
+    background: #fff9e6;
+    padding: 5px 10px;
+    border-radius: 4px;
+    color: #f39c12;
+    font-family: monospace;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .students-table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .bulk-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .bulk-options {
+        max-width: none;
+    }
+    
+    .students-table {
+        font-size: 14px;
+    }
+    
+    .student-info {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .student-meta {
+        justify-content: center;
+    }
+    
+    .action-buttons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-actions {
+        flex-direction: column;
+    }
+    
+    .btn-primary, .btn-secondary {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .student-meta {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .action-buttons {
+        flex-wrap: wrap;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Print Styles */
+@media print {
+    .action-buttons,
+    .bulk-actions-card,
+    .distribution-tabs,
+    .admin-nav,
+    .form-actions {
+        display: none !important;
+    }
+    
+    .student-item {
+        break-inside: avoid;
+        border: 1px solid #ddd !important;
+    }
+    
+    .students-table {
+        border: 1px solid #ddd;
+    }
+    
+    .students-table th {
+        background: #f1f1f1 !important;
+        color: #000 !important;
+    }
+}
